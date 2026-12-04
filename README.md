@@ -71,7 +71,7 @@
 
 ## 知识图谱一瞥
 
-以 Lecture 7「词嵌入模型」为例，课程用可视化方式串起从 One-hot 稀疏表示到 Word2Vec、Transformer/BERT、SBERT、BGE-M3 与 Qwen3-Embedding 的演进路线：
+课程用可视化方式串起从 One-hot 稀疏表示到 Word2Vec、Transformer/BERT、SBERT、BGE-M3 与 Qwen3-Embedding 的演进路线（下图为词嵌入模块知识图）：
 
 ![词嵌入模型知识图](images/lecture6-embedding-map.png)
 
