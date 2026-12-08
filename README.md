@@ -43,6 +43,17 @@
 
 ![NLP 发展历程](images/nlp-history.png)
 
+## AI 在经管研究中的应用
+
+大语言模型正在重塑经济与管理研究的范式：它既是高效率的**文本测量工具**（情感、主题、语义分类），也是可以模拟经济主体行为、辅助推理与写作的**研究助手**。本课程专设模块，把 AI 从「工具」提升到「研究范式」的高度。
+
+- **文本测量**：用 LLM 提取政策不确定性、市场情绪、企业数字化转型等过去难以量化的概念（如金星晔等，2024，用 ERNIE 测度企业数字化转型）
+- **预测与资产定价**：LLM 对新闻的语义判断可预测股票收益（Lopez-Lira & Tang）；大模型提供超越传统小模型的样本外预测能力
+- **研究助手**：创意生成、文献综述、代码编写、数学推导与稳健性检验（Korinek, 2023, *JEL*）
+- **新型数据**：AI 驱动的定性访谈与开放式问卷分析，揭示经济信念与行为机制（Haaland et al., 2025, *JEL*）
+
+> 核心判断：LLM 不会取代研究者，但善用 LLM 的研究者将显著提升研究效率与边界。本课程的 Agent 与 Skill 设计模块，正是帮助你把 AI 变成可复用的研究生产力。
+
 ## 课程体系框架
 
 从文本数据获取到 LLM 进阶应用，课程知识体系可概括为五个递进的模块：
@@ -77,11 +88,43 @@
 
 > 课件将持续更新，建议按讲次顺序学习；每讲 Notebook 既包含讲解，也包含可运行的代码示例。
 
-## 参考书目
+## 参考教材与文献
 
-- 《大数据分析——Python 实践与大型语言模型应用》：Python 基础、数据处理、机器学习与大模型应用
-- 《经济金融文本分析》：文本分析的学术方法与经济金融领域应用
+**主要教材**
 
+<table>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/colorfulsnk/python-text-analysis-course/main/images/textbook-big-data.png" width="180"><br><b>《大数据分析：Python实践与大型语言模型应用》</b><br>谢佳松 主编，刘娟 副主编<br>东北财经大学出版社, 2026</td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/colorfulsnk/python-text-analysis-course/main/images/textbook-econ-text.png" width="180"><br><b>《经济金融文本分析》</b><br>林建浩、张一帆、陈良源 著<br>高等教育出版社, 2025</td>
+</tr>
+</table>
+
+**参考文献（按主题分组，均为经管领域文本分析 / LLM 相关文献）**
+
+*文本分析与大语言模型：方法综述*
+
+- Loughran, T., & McDonald, B. (2016). Textual Analysis in Accounting and Finance: A Survey. *Journal of Accounting Research*, 54(4), 1187–1230.
+- 沈艳、陈赟、黄卓（2019）《文本大数据分析在经济学和金融学中的应用：一个文献综述》，《经济学（季刊）》第18卷第4期，1153–1186。
+- Korinek, A. (2023). Generative AI for Economic Research: Use Cases and Implications for Economists. *Journal of Economic Literature*, 61(4), 1281–1317.
+- Haaland, I., Roth, C., Stantcheva, S., & Wohlfart, J. (2025). Understanding Economic Behavior Using Open-Ended Survey Data. *Journal of Economic Literature*, 63(4), 1244–1280.
+
+*LLM 在金融与资产定价中的应用*
+
+- Lopez-Lira, A., & Tang, Y. Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models（工作论文 / *Journal of Financial Economics* 审稿中）.
+
+*基于大语言模型的经济与创新测度*
+
+- 金星晔、左从江、方明月、李涛、聂辉华（2024）《企业数字化转型的测度难题：基于大语言模型的新方法与新发现》，《经济研究》第3期，34–53。
+- 刘青、肖柏高（2023）《劳动力成本与劳动节约型技术创新——来自 AI 语言模型和专利文本的证据》，《经济研究》第2期。
+
+*文本分析 / LLM 与创新扩散（授课团队论文）*
+
+- 谢佳松、樊嘉诚、林建浩（2025）《信息摩擦、公共数据与企业创新边界》，《经济研究》第11期。关键词：信息摩擦、公共数据、创新边界、数据结构、大语言模型。
+- 谢佳松、林建浩（2025）《双边信任与创新扩散》，《世界经济》第9期，59–88。
+- 谢佳松、才国伟（2025）《金融网络何以推动创新扩散》，《财贸经济》第1期，99–115。
+- 谢佳松、林建浩、罗挺威（2023）《传统善会善堂的历史遗产——基于企业社会责任的研究》，《财经研究》第4期，109–123。
+
+> 以上文献的作者、卷期与页码均经期刊官网 / RePEc / DOI 逐条核对。
 ---
 
 ## 使用说明
