@@ -95,7 +95,7 @@
 <table>
 <tr>
 <td align="center" width="50%"><img src="https://raw.githubusercontent.com/colorfulsnk/python-text-analysis-course/main/images/textbook-big-data.png" width="180"><br><b>《大数据分析：Python实践与大型语言模型应用》</b><br>谢佳松 主编，刘娟 副主编<br>东北财经大学出版社, 2026</td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/colorfulsnk/python-text-analysis-course/main/images/textbook-econ-text.png" width="180"><br><b>《经济金融文本分析》</b><br>林建浩、张一帆、陈良源 著<br>高等教育出版社, 2025</td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/colorfulsnk/python-text-analysis-course/main/images/textbook-econ-text-v2.png" width="180"><br><b>《经济金融文本分析》</b><br>林建浩、张一帆、陈良源 著<br>高等教育出版社, 2025</td>
 </tr>
 </table>
 
